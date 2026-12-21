@@ -1,0 +1,6 @@
+engine,quant,drafting,en_tok_s,zh_tok_s,code_tok_s,prefill_tok_s,notes
+Strata-rdna3 (final),UD-IQ4_XS,DFlash2 zh60k spec8 conf0.65,206,168,328,5400,two-round mean; single-run variance ~10%
+Strata-rdna3 (no speculation),UD-IQ4_XS,off,134.7,132.9,138.8,6361,
+Citron,Q4_K_S,DFlash2,178,146,288,4101,
+Citron (no speculation),Q4_K_S,off,164,165,170,,
+Carnelian,-,MTP,148.5,113.7,210.4,3726,previous resident

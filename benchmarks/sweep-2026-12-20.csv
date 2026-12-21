@@ -1,0 +1,22 @@
+config,en_tok_s,zh_tok_s,code_tok_s,prefill_tok_s
+stock spec8 conf0.35 (baseline),194,163,299,5373
+stock spec5 conf0.35,200,168,307,5579
+stock spec6 conf0.35,204,164,319,5564
+stock spec10 conf0.35,202,173,306,4134
+stock spec8 conf0.5,219,171,321,5481
+stock spec8 conf0.2,204,164,328,5538
+stock spec8 conf0.35 prefill16384,199,168,329,5547
+stock spec8 conf0.35 prefill4096,215,170,300,5534
+stock spec8 conf0.35 vram256,213,168,326,5550
+stock spec8 conf0.35 GR off,184,151,268,5512
+abliterated spec8 conf0.35,167,141,275,5139
+abliterated spec8 conf0.5,173,162,324,5330
+abliterated spec6 conf0.5,178,148,285,4594
+abliterated spec10 conf0.5,173,149,328,5365
+abliterated spec8 conf0.65,213,172,304,5435
+abliterated spec8 conf0.5 prefill16384,212,170,320,2342
+abliterated spec8 conf0.5 convcache,201,172,321,5488
+abliterated spec8 conf0.65 convcache,194,168,340,5412
+abliterated spec8 conf0.8 convcache,190,162,302,5397
+abliterated spec10 conf0.65 convcache,206,171,324,5388
+abliterated spec8 conf0.65 convcache (final retest),218,169,316,5391

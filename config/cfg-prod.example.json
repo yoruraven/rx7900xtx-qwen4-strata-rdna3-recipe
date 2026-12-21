@@ -1,0 +1,40 @@
+{
+  "exe": "/home/<user>/strata-rdna3/build-q4lite/strata",
+  "args": [
+    "--pack", "/home/<user>/models/qwen4-ud-iq4xs-uncensored/pack-ud-iq4xs-uncensored",
+    "--native", "/home/<user>/models/qwen4-ud-iq4xs-uncensored/qwen4-ud-iq4xs-uncensored-trunk40.gguf",
+    "--native-dense-gguf", "/home/<user>/models/qwen4-ud-iq4xs-uncensored/qwen4-ud-iq4xs-uncensored-trunk40.gguf",
+    "--ple-gguf", "/home/<user>/models/qwen4-ud-iq4xs/Qwen4-35B-A3B-UD-IQ4_XS-00002-of-00002.gguf",
+    "--expert-profile", "/home/<user>/models/expert-profile-40x256.bin",
+    "--expert-cache", "auto",
+    "--prefill", "8192",
+    "--max-context", "262144",
+    "--kv", "int8",
+    "--vram-reserve-mib", "512",
+    "--conversation-cache-mib", "8192",
+    "--mtp-draft-vocab", "/home/<user>/strata-rdna3/rdna3/draft_vocab_zh60k.bin",
+    "--kv-grow",
+    "--conversation-cache-slots", "8"
+  ],
+  "cwd": "/home/<user>/strata-rdna3",
+  "tokenizer": "/home/<user>/models/qwen4-ud-iq4xs-uncensored/pack-ud-iq4xs-uncensored/tokenizer",
+  "model_name": "qwen4-35b-a3b-ud-iq4xs-uncensored-rdna3",
+  "log": "/tmp/strata-rdna3-engine.log",
+  "lib_dirs": ["/home/<user>/therock-venv/lib/python3.14/site-packages/_rocm_sdk_devel/lib"],
+  "port": 8080,
+  "backend": "hip",
+  "gpu": [0],
+  "env": {
+    "HIP_VISIBLE_DEVICES": "0",
+    "LD_LIBRARY_PATH": "/home/<user>/therock-venv/lib/python3.14/site-packages/_rocm_sdk_devel/lib",
+    "STRATA_NO_ARENA_THP": "1"
+  },
+  "host": "0.0.0.0",
+  "drafting": "dflash2",
+  "dflash2": {
+    "pack": "/home/<user>/models/dflash2-qwen4-q8.pack",
+    "family": "qwen4",
+    "tap": "block-input"
+  },
+  "user_args": ["--spec", "8", "--draft-conf", "0.65"]
+}

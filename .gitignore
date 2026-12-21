@@ -1,0 +1,5 @@
+*.gguf
+*.pack
+*.bin
+models/
+*.log

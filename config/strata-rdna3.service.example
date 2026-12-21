@@ -1,0 +1,21 @@
+# /etc/systemd/system/strata-rdna3.service
+# 改 <user> 为你的用户名后: sudo systemctl daemon-reload && sudo systemctl enable --now strata-rdna3
+[Unit]
+Description=Strata-rdna3 Qwen4-35B-A3B UD-IQ4_XS + DFlash2 (RX 7900 XTX, port 8080)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=<user>
+WorkingDirectory=/home/<user>/strata-rdna3
+ExecStart=/home/<user>/venv/bin/python -m serve.server --engine strata --config /home/<user>/models/qwen4-ud-iq4xs-uncensored/cfg-prod.json --host 0.0.0.0 --port 8080
+Restart=on-failure
+RestartSec=10
+KillMode=control-group
+TimeoutStopSec=30
+StandardOutput=append:/home/<user>/models/qwen4-ud-iq4xs-uncensored/strata-rdna3-server.log
+StandardError=append:/home/<user>/models/qwen4-ud-iq4xs-uncensored/strata-rdna3-server.log
+
+[Install]
+WantedBy=multi-user.target
